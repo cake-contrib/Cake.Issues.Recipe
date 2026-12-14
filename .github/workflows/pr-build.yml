@@ -13,9 +13,10 @@ jobs:
       - name: Install .NET
         uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
-          # .NET 5 required for GitVersion
+          # .NET 5 required for GitVersion, .NET 8 required for Cake.Recipe
           dotnet-version: |
             5.x
+            8.x
             10.x
             11.x
       - name: Build

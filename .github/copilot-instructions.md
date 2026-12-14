@@ -7,7 +7,7 @@ Always reference these instructions first and fallback to search or bash command
 ## Working Effectively
 
 ### Prerequisites
-- Install .NET 10 and .NET 11 SDKs
+- Install .NET 10 and .NET 11 SDKs, and .NET 8 (required for Cake.Recipe used by the build)
 - For integration tests: Install `markdownlint-cli` globally: `npm install -g markdownlint-cli`
 
 ### Bootstrap, build, and test the repository
