@@ -7,6 +7,7 @@ using Cake.Common;
 using Cake.Common.Build;
 using Cake.Common.Diagnostics;
 using Cake.Common.IO;
+using Cake.Core;
 using Cake.Core.IO;
 using Cake.Issues.BuildServer;
 using System.Net;
@@ -119,7 +120,7 @@ internal sealed class GitHubActionsBuildServer : BaseBuildServer
         {
             if (stream == null)
             {
-                throw new ApplicationException($"Could not load resource {templateName}");
+                throw new CakeException($"Could not load resource {templateName}");
             }
 
             using (var sr = new StreamReader(stream))

@@ -16,9 +16,8 @@ jobs:
           # .NET 5 required for GitVersion
           dotnet-version: |
             5.x
-            8.x
-            9.x
             10.x
+            11.x
       - name: Build
         run: .\build.ps1
         shell: powershell

@@ -4,6 +4,7 @@ using Cake.Common;
 using Cake.Common.Build;
 using Cake.Common.Build.AzurePipelines.Data;
 using Cake.Common.IO;
+using Cake.Core;
 using Cake.Core.IO;
 
 /// <summary>
@@ -47,7 +48,7 @@ internal sealed class AzureDevOpsBuildServer : BaseBuildServer
 
         return int.TryParse(context.EnvironmentVariable("SYSTEM_PULLREQUEST_PULLREQUESTID"), out var pullRequestId)
             ? pullRequestId
-            : throw new Exception($"Invalid pull request ID: {context.EnvironmentVariable("SYSTEM_PULLREQUEST_PULLREQUESTID")}");
+            : throw new CakeException($"Invalid pull request ID: {context.EnvironmentVariable("SYSTEM_PULLREQUEST_PULLREQUESTID")}");
     }
 
     /// <inheritdoc />
@@ -88,7 +89,7 @@ internal sealed class AzureDevOpsBuildServer : BaseBuildServer
         {
             if (stream == null)
             {
-                throw new ApplicationException($"Could not load resource {templateName}");
+                throw new CakeException($"Could not load resource {templateName}");
             }
 
             using (var sr = new StreamReader(stream))

@@ -7,7 +7,7 @@ Always reference these instructions first and fallback to search or bash command
 ## Working Effectively
 
 ### Prerequisites
-- Install .NET 8 and .NET 9 SDKs
+- Install .NET 10 and .NET 11 SDKs
 - For integration tests: Install `markdownlint-cli` globally: `npm install -g markdownlint-cli`
 
 ### Bootstrap, build, and test the repository
@@ -25,7 +25,7 @@ Always reference these instructions first and fallback to search or bash command
 ### Run integration tests
 - ALWAYS run `./build.sh --target=Create-NuGet-Packages` first in the root directory to create NuGet packages
 - Run specific integration test:
-  - `cd tests/script-runner/net8.0-git-cli/`
+  - `cd tests/script-runner/net10.0-git-cli/`
   - `chmod +x build.sh && ./build.sh` -- takes 20 seconds. NEVER CANCEL. Set timeout to 120+ seconds.
 - Integration tests validate the recipes work correctly with sample projects
 
@@ -97,7 +97,7 @@ tests/
 - `DotNetCore-Restore`: Restore NuGet packages only
 
 #### Integration test structure
-- Each test has variants for .NET 8/9 and different repository providers (git-cli, cake-git)
+- Each test has variants for .NET 10/11 and different repository providers (git-cli, cake-git)
 - Tests contain sample projects that demonstrate recipe functionality
 - Tests validate issues are detected and reported correctly
 
