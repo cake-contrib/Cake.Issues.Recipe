@@ -73,6 +73,10 @@ After reviewing the new CI results, publish the draft on the [GitHub releases pa
 `master` as target. Publishing the release creates the `X.Y.Z` tag, which triggers the build
 that publishes the NuGet packages. Do not create the tag during release preparation or merging.
 
+The publishing workflow stays on Ubuntu 24.04 while Cake.Recipe uses Mono to push packages.
+If the release-branch build gets `401 Unauthorized` from Azure Artifacts, check the
+`AZURE_USER` and `AZURE_PASSWORD` secrets and the publisher's write access to the feed.
+
 [agent skills]: https://docs.github.com/copilot/concepts/agents/about-agent-skills
 [GitHub releases page]: https://github.com/cake-contrib/Cake.Issues.Recipe/releases
 
