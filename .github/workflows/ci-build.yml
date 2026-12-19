@@ -12,7 +12,8 @@ jobs:
   # Build
   Build:
     name: Build
-    runs-on: ubuntu-26.04
+    # Cake.Recipe pushes with NuGet.exe under Mono; Ubuntu 26.04 no longer provisions Mono's trust store.
+    runs-on: ubuntu-24.04
     steps:
       - name: Get the sources
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
