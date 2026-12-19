@@ -32,7 +32,10 @@
         {
             "description": "Ignore Cake minor and patch updates",
             "matchPackageNames": [
-                "/^[Cc]ake/"
+                "cake.tool",
+                "Cake.Frosting",
+                "Cake.Testing",
+                "Cake.Testing.Xunit"
             ],
             "matchUpdateTypes": [
                 "minor",
@@ -50,6 +53,22 @@
             ],
             "matchFileNames": [
                 "tests/**/global.json"
+            ],
+            "matchUpdateTypes": [
+                "major"
+            ],
+            "enabled": false
+        },
+        {
+            "description": "Keep the publishing workflow on Ubuntu 24.04 while Cake.Recipe uses Mono for NuGet pushes",
+            "matchManagers": [
+                "github-actions"
+            ],
+            "matchDepNames": [
+                "ubuntu"
+            ],
+            "matchFileNames": [
+                ".github/workflows/ci-build.yml"
             ],
             "matchUpdateTypes": [
                 "major"
