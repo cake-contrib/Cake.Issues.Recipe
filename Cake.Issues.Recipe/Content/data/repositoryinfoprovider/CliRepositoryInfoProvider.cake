@@ -61,7 +61,7 @@ public class CliRepositoryInfoProvider : IRepositoryInfoProvider
 
         return exitCode == 0
             ? redirectedStandardOutput
-            : throw new Exception(
+            : throw new CakeException(
                 $"Git command failed with arguments {gitArguments}. Exit code: {exitCode}. Error output: {string.Join(Environment.NewLine, redirectedErrorOutput)}"
             );
     }

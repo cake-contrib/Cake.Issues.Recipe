@@ -40,11 +40,10 @@ Task("Generate-Version-File")
         // Write metadata to configuration file
         System.IO.File.WriteAllText(
             "./Cake.Issues.Recipe/cake-version.yml",
-            @"TargetCakeVersion: 6.0.0
+            @"TargetCakeVersion: 7.0.0
 TargetFrameworks:
-- net8.0
-- net9.0
-- net10.0"
+- net10.0
+- net11.0"
         );
 
         // Write metadata to class for use when running a build

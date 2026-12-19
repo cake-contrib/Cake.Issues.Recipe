@@ -39,7 +39,7 @@ public class AzureDevOpsBuildServer : BaseBuildServer
 
         return int.TryParse(context.EnvironmentVariable("SYSTEM_PULLREQUEST_PULLREQUESTID"), out var pullRequestId)
             ? pullRequestId
-            : throw new Exception($"Invalid pull request ID: {context.EnvironmentVariable("SYSTEM_PULLREQUEST_PULLREQUESTID")}");
+            : throw new CakeException($"Invalid pull request ID: {context.EnvironmentVariable("SYSTEM_PULLREQUEST_PULLREQUESTID")}");
    }
 
     /// <inheritdoc />

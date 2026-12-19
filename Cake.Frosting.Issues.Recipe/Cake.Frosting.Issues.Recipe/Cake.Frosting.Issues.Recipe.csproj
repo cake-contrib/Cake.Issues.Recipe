@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\Cake.Frosting.Issues.Recipe.xml</DocumentationFile>
     <ImplicitUsings>enable</ImplicitUsings>
     <EnableNETAnalyzers>true</EnableNETAnalyzers>
@@ -40,25 +40,25 @@ For recipe compatible with Cake Script Runners see Cake.Issues.Recipe.</Descript
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Cake.Frosting.AzureDevOps" Version="5.0.3" />
-    <PackageReference Include="Cake.Frosting" Version="6.2.0" PrivateAssets="All" />
+    <PackageReference Include="Cake.Frosting.AzureDevOps" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting" Version="7.0.0" PrivateAssets="All" />
     <PackageReference Include="Cake.Frosting.Git" Version="5.0.1" />
-    <PackageReference Include="Cake.Issues" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.EsLint" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.InspectCode" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.Markdownlint" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.MsBuild" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.Sarif" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.Tap" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.BuildServer" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.BuildServer.AppVeyor" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.BuildServer.GitHubActions" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.PullRequests" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.PullRequests.AzureDevOps" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.Reporting" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.Reporting.Sarif" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.Reporting.Generic" Version="6.1.0" />
-    <PackageReference Include="Cake.Frosting.Issues.Reporting.Console" Version="6.1.0" />
+    <PackageReference Include="Cake.Issues" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.EsLint" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.InspectCode" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.Markdownlint" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.MsBuild" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.Sarif" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.Tap" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.BuildServer" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.BuildServer.AppVeyor" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.BuildServer.GitHubActions" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.PullRequests" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.PullRequests.AzureDevOps" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.Reporting" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.Reporting.Sarif" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.Reporting.Generic" Version="7.0.0" />
+    <PackageReference Include="Cake.Frosting.Issues.Reporting.Console" Version="7.0.0" />
     <PackageReference Include="Cake.GitHub" Version="1.0.0" />
   </ItemGroup>
 

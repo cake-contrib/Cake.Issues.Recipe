@@ -19,6 +19,8 @@ internal sealed class CakeContextFixture
     public IToolLocator Tools { get; set; }
     public ICakeDataService Data { get; set; }
     public ICakeConfiguration Configuration { get; set; }
+    public IToolInstaller ToolInstaller { get; set; }
+    public IServiceProvider ServiceProvider { get; set; }
 
     public CakeContextFixture()
     {
@@ -35,6 +37,8 @@ internal sealed class CakeContextFixture
         this.Tools = Substitute.For<IToolLocator>();
         this.Data = Substitute.For<ICakeDataService>();
         this.Configuration = new FakeConfiguration();
+        this.ToolInstaller = Substitute.For<IToolInstaller>();
+        this.ServiceProvider = Substitute.For<IServiceProvider>();
     }
 
     public IssuesContext CreateContext() => new(
@@ -48,6 +52,8 @@ internal sealed class CakeContextFixture
             this.Registry,
             this.Tools,
             this.Data,
-            this.Configuration),
+            this.Configuration,
+            this.ToolInstaller,
+            this.ServiceProvider),
         RepositoryInfoProviderType.Cli);
 }
