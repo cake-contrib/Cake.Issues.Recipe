@@ -6,12 +6,13 @@
     ],
     "packageRules": [
         {
-            "description": "Group Cake.Issues addins",
+            "description": "Group Cake.Issues addins and bump bare NuGet versions",
             "matchManagers": [
                 "cake",
                 "nuget"
             ],
             "groupName": "Cake.Issues",
+            "rangeStrategy": "bump",
             "matchPackageNames": [
                 "/Cake.Issues/",
                 "/Cake.Frosting.Issues/"
